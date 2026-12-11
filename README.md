@@ -1,1 +1,1 @@
-# novamind-ai
+# NovaMind-ai
